@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using GoogleMobileAds.Api;
 using GoogleMobileAds.Ump.Api;
@@ -44,6 +45,30 @@ public class AdsManager : MonoBehaviour
     int gameOversSinceLastAd;
     float lastFullScreenAdTime = -9999f;
     bool fullScreenAdShowing;
+
+    // Consent (UMP) callbacks can arrive on an Android thread; Unity and ad calls
+    // are queued here and run on Unity's main thread in Update().
+    static readonly Queue<Action> mainThreadQueue = new Queue<Action>();
+
+    static void RunOnMainThread(Action action)
+    {
+        lock (mainThreadQueue) mainThreadQueue.Enqueue(action);
+    }
+
+    void Update()
+    {
+        while (true)
+        {
+            Action next;
+            lock (mainThreadQueue)
+            {
+                if (mainThreadQueue.Count == 0) return;
+                next = mainThreadQueue.Dequeue();
+            }
+            try { next(); }
+            catch (Exception e) { Debug.LogError(Tag + "Main thread action failed: " + e); }
+        }
+    }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     static void Bootstrap()
@@ -129,8 +154,9 @@ public class AdsManager : MonoBehaviour
         // right away while the consent info refreshes in the background.
         if (SafeCanRequestAds()) StartSdk();
 
+        Debug.Log(Tag + "Requesting consent info");
         var request = new ConsentRequestParameters();
-        ConsentInformation.Update(request, (FormError updateError) =>
+        ConsentInformation.Update(request, (FormError updateError) => RunOnMainThread(() =>
         {
             if (updateError != null)
             {
@@ -141,15 +167,16 @@ public class AdsManager : MonoBehaviour
                 return;
             }
 
-            ConsentForm.LoadAndShowConsentFormIfRequired((FormError formError) =>
+            Debug.Log(Tag + "Consent info updated, status " + ConsentInformation.ConsentStatus);
+            ConsentForm.LoadAndShowConsentFormIfRequired((FormError formError) => RunOnMainThread(() =>
             {
                 if (formError != null)
                     Debug.LogWarning(Tag + "Consent form error: " + formError.Message);
 
                 if (SafeCanRequestAds()) StartSdk();
                 else Debug.Log(Tag + "User has not allowed ads yet; ads stay off.");
-            });
-        });
+            }));
+        }));
     }
 
     static bool SafeCanRequestAds()
@@ -193,13 +220,13 @@ public class AdsManager : MonoBehaviour
         sdkStarted = true;
 
         Debug.Log(Tag + "Initializing Google Mobile Ads" + (UseTestAds ? " (TEST ads)" : ""));
-        MobileAds.Initialize(status =>
+        MobileAds.Initialize(status => RunOnMainThread(() =>
         {
             Debug.Log(Tag + "Google Mobile Ads initialized");
             LoadInterstitial();
             LoadRewarded();
             UpdateBannerForScene(SceneManager.GetActiveScene());
-        });
+        }));
     }
 
     // ----------------------------------------------------------------- banner
