@@ -5,16 +5,19 @@
 /// </summary>
 public static class AdsConfig
 {
-    // Real interstitial unit (already existed in the client's AdMob account).
+    // App ID (Assets > Google Mobile Ads > Settings) is ~7008321466, the AdMob app
+    // "Maude Natasha: Office Odyssey". Before Dec 31 2026 this project used
+    // ~7527973865 while the Natasha project used ~7008321466 (mixed up).
+
+    // Interstitial unit that was already in the code. TODO: confirm in AdMob that it
+    // belongs to the ~7008321466 app; if not, create one there and paste it here.
     public const string AndroidInterstitialId = "ca-app-pub-6028427207205871/7511661993";
 
-    // TODO: create a Rewarded ad unit for this app in AdMob and paste its ID here.
-    // While empty, release builds show no rewarded ads (the Continue button stays hidden).
-    public const string AndroidRewardedId = "";
+    // Rewarded unit (created Dec 31 2026 under app ~7008321466).
+    public const string AndroidRewardedId = "ca-app-pub-6028427207205871/1706627317";
 
-    // TODO: create a Banner ad unit for this app in AdMob and paste its ID here.
-    // While empty, release builds show no banner.
-    public const string AndroidBannerId = "";
+    // Banner unit (created Dec 31 2026 under app ~7008321466).
+    public const string AndroidBannerId = "ca-app-pub-6028427207205871/8080463973";
 
     // Build Settings scene indexes where a banner is allowed (menus only, never gameplay).
     public static readonly int[] BannerSceneIndexes = { 0, 8 };

@@ -11,9 +11,9 @@ All ad code is in `Assets/Scripts/AdsManager.cs`; IDs and limits in `Assets/Scri
 - Development Build = Google test ads automatically. Release = real IDs.
 
 ## Still to do in AdMob
-1. Create a **Rewarded** ad unit and a **Banner** ad unit for this app and paste
-   their IDs into `AdsConfig.cs`. Until then, release builds show no rewarded
-   ads or banner (only the interstitial).
+1. Done: app ID fixed to ~7008321466 (it was ~7527973865), Rewarded and Banner
+   unit IDs are in `AdsConfig.cs` (Dec 31 2026). Confirm the interstitial unit
+   /7511661993 belongs to the ~7008321466 app.
 2. Privacy & messaging: create a **GDPR message** (and US states message) for
    this app so the consent form can show.
 3. Put `app-ads.txt` (in this repo) at the root of the developer website that
