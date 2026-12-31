@@ -1,0 +1,25 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.utmp/
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.pidb
+*.userprefs
+*.apk
+*.aab
+*.symbols.zip
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+# Signing secrets: never commit
+*.keystore
+*.jks
+*.p12
+keystore.properties

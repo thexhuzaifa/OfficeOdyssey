@@ -1,0 +1,1047 @@
+fileFormatVersion: 2
+guid: 4dadc02231cceed459ec5348138a677f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7597721076319119925
+    second: quizUI_0
+  - first:
+      213: 430028876132891166
+    second: quizUI_1
+  - first:
+      213: 5430252513429221259
+    second: quizUI_2
+  - first:
+      213: 1954994955617641648
+    second: quizUI_3
+  - first:
+      213: 7891070219134545439
+    second: quizUI_4
+  - first:
+      213: 5463526815977054531
+    second: quizUI_5
+  - first:
+      213: -484569295360423749
+    second: quizUI_6
+  - first:
+      213: 7130719445919508383
+    second: quizUI_7
+  - first:
+      213: 4707312718046075769
+    second: quizUI_8
+  - first:
+      213: -6475413161773618704
+    second: quizUI_9
+  - first:
+      213: 4894656905972215768
+    second: quizUI_10
+  - first:
+      213: 6312369999721148343
+    second: quizUI_11
+  - first:
+      213: 360666480628300927
+    second: quizUI_12
+  - first:
+      213: 8198743329646204170
+    second: quizUI_13
+  - first:
+      213: 5319990828452959476
+    second: quizUI_14
+  - first:
+      213: 5036079711273649849
+    second: quizUI_15
+  - first:
+      213: -8169068767936408637
+    second: quizUI_16
+  - first:
+      213: -5480899878127528993
+    second: quizUI_17
+  - first:
+      213: -3115458008522568665
+    second: quizUI_18
+  - first:
+      213: 8601379869476569202
+    second: quizUI_19
+  - first:
+      213: 6664907803692756388
+    second: quizUI_20
+  - first:
+      213: -7937270722192339242
+    second: quizUI_21
+  - first:
+      213: 1318574561085289785
+    second: quizUI_22
+  - first:
+      213: 4417820268657059531
+    second: quizUI_23
+  - first:
+      213: -5273607514207488776
+    second: quizUI_24
+  - first:
+      213: -4931977563444994861
+    second: quizUI_25
+  - first:
+      213: -4843235554827672398
+    second: quizUI_26
+  - first:
+      213: -367966724270183981
+    second: quizUI_27
+  - first:
+      213: -5600230226040422438
+    second: quizUI_28
+  - first:
+      213: 1707998201163805060
+    second: quizUI_29
+  - first:
+      213: -9222074224371964846
+    second: quizUI_30
+  - first:
+      213: -8651038494666527768
+    second: quizUI_31
+  - first:
+      213: 3720064093562460487
+    second: quizUI_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: quizUI_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 421
+        width: 339
+        height: 603
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5108f7fe87f8690800000000000000
+      internalID: -7597721076319119925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_1
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1006
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1abf050cf4c7f500800000000000000
+      internalID: 430028876132891166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_2
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 999
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fee97e3e12c5b40800000000000000
+      internalID: 5430252513429221259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_3
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 821
+        width: 554
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4254bdd89812b10800000000000000
+      internalID: 1954994955617641648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_4
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 827
+        width: 131
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ead2d3e86b28d60800000000000000
+      internalID: 7891070219134545439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_5
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 873
+        width: 286
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341222f21b852db40800000000000000
+      internalID: 5463526815977054531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_6
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 991
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb80bf01bc67649f0800000000000000
+      internalID: -484569295360423749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_7
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 911
+        width: 90
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97a00f4e8765f260800000000000000
+      internalID: 7130719445919508383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_8
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 643
+        width: 673
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b90d50afbb35140800000000000000
+      internalID: 4707312718046075769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_10
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 395
+        width: 274
+        height: 430
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfe2e1e5805de340800000000000000
+      internalID: 4894656905972215768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_11
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 809
+        width: 91
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf2634021b0a9750800000000000000
+      internalID: 6312369999721148343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_12
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 663
+        width: 78
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c7d34d048510500800000000000000
+      internalID: 360666480628300927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_13
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 711
+        width: 94
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a055a289e99c7c170800000000000000
+      internalID: 8198743329646204170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_14
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 558
+        width: 658
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f45642d87764d940800000000000000
+      internalID: 5319990828452959476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_15
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 566
+        width: 79
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6840ba0dfb3e540800000000000000
+      internalID: 5036079711273649849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_16
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 615
+        width: 83
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c39965bc33a1ae80800000000000000
+      internalID: -8169068767936408637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_17
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 451
+        width: 225
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd31ab2999eefe3b0800000000000000
+      internalID: -5480899878127528993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_18
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 519
+        width: 91
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ccd59927ba3c4d0800000000000000
+      internalID: -3115458008522568665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_19
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 287
+        width: 356
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270c8525b6d3e5770800000000000000
+      internalID: 8601379869476569202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_20
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 399
+        width: 659
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ade5d3d5528e7c50800000000000000
+      internalID: 6664907803692756388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_21
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 291
+        width: 76
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de0e95e45629d190800000000000000
+      internalID: -7937270722192339242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_22
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 285
+        width: 81
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935fa53c3948c4210800000000000000
+      internalID: 1318574561085289785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_23
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 319
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc623d2b0204f4d30800000000000000
+      internalID: 4417820268657059531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_24
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 319
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4f4d618e160d6b0800000000000000
+      internalID: -5273607514207488776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_25
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 319
+        width: 70
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc1aaa69881e8bb0800000000000000
+      internalID: -4931977563444994861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_26
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 323
+        width: 71
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b464f66cee59ccb0800000000000000
+      internalID: -4843235554827672398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_27
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 420
+        height: 283
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d926beb638b4eaf0800000000000000
+      internalID: -367966724270183981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_28
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 185
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf747cd74cf742b0800000000000000
+      internalID: -5600230226040422438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_29
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 137
+        width: 138
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481ff59805704b710800000000000000
+      internalID: 1707998201163805060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_30
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 175
+        width: 88
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254e5048a5c940080800000000000000
+      internalID: -9222074224371964846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_31
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1
+        width: 865
+        height: 285
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebeb23035651f780800000000000000
+      internalID: -8651038494666527768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_32
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 1
+        width: 322
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749d976559250a330800000000000000
+      internalID: 3720064093562460487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_33
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 480
+        width: 659
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccde2abd989ca464ea4086e8ebbd7498
+      internalID: 1954078413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_34
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 318
+        width: 659
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2ffc47c5bb8f5540a7adb41a8e551b7
+      internalID: 915686262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quizUI_9
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 521
+        width: 267
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 025a46d3c84836641893296d6809ade8
+      internalID: -6475413161773618704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df3485d35e4d9df42993b7389c417539
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      quizUI_0: -7597721076319119925
+      quizUI_1: 430028876132891166
+      quizUI_10: 4894656905972215768
+      quizUI_11: 6312369999721148343
+      quizUI_12: 360666480628300927
+      quizUI_13: 8198743329646204170
+      quizUI_14: 5319990828452959476
+      quizUI_15: 5036079711273649849
+      quizUI_16: -8169068767936408637
+      quizUI_17: -5480899878127528993
+      quizUI_18: -3115458008522568665
+      quizUI_19: 8601379869476569202
+      quizUI_2: 5430252513429221259
+      quizUI_20: 6664907803692756388
+      quizUI_21: -7937270722192339242
+      quizUI_22: 1318574561085289785
+      quizUI_23: 4417820268657059531
+      quizUI_24: -5273607514207488776
+      quizUI_25: -4931977563444994861
+      quizUI_26: -4843235554827672398
+      quizUI_27: -367966724270183981
+      quizUI_28: -5600230226040422438
+      quizUI_29: 1707998201163805060
+      quizUI_3: 1954994955617641648
+      quizUI_30: -9222074224371964846
+      quizUI_31: -8651038494666527768
+      quizUI_32: 3720064093562460487
+      quizUI_33: 1954078413
+      quizUI_34: 915686262
+      quizUI_4: 7891070219134545439
+      quizUI_5: 5463526815977054531
+      quizUI_6: -484569295360423749
+      quizUI_7: 7130719445919508383
+      quizUI_8: 4707312718046075769
+      quizUI_9: -6475413161773618704
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

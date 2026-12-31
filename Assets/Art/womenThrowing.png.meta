@@ -1,0 +1,1494 @@
+fileFormatVersion: 2
+guid: e58fab0133a0fee47b2d869c0c652839
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5534048559170045484
+    second: womenThrowing_0
+  - first:
+      213: -4037942004225571281
+    second: womenThrowing_1
+  - first:
+      213: 3533176941954680498
+    second: womenThrowing_2
+  - first:
+      213: 90595964894559154
+    second: womenThrowing_3
+  - first:
+      213: -6371092834934412299
+    second: womenThrowing_4
+  - first:
+      213: -3267964796580686808
+    second: womenThrowing_5
+  - first:
+      213: 5028369284836794591
+    second: womenThrowing_6
+  - first:
+      213: -2745799591554957740
+    second: womenThrowing_7
+  - first:
+      213: 1112625420238814770
+    second: womenThrowing_8
+  - first:
+      213: 8575706219921923563
+    second: womenThrowing_9
+  - first:
+      213: -2064957037035956552
+    second: womenThrowing_10
+  - first:
+      213: -3585502978952897360
+    second: womenThrowing_11
+  - first:
+      213: -4274103100231094543
+    second: womenThrowing_12
+  - first:
+      213: -6091119765910338602
+    second: womenThrowing_13
+  - first:
+      213: -2780984844619351108
+    second: womenThrowing_14
+  - first:
+      213: 1277486672878741620
+    second: womenThrowing_15
+  - first:
+      213: -445176828801528754
+    second: womenThrowing_16
+  - first:
+      213: -8274093581561642325
+    second: womenThrowing_17
+  - first:
+      213: -1455476415889269275
+    second: womenThrowing_18
+  - first:
+      213: 1019159119772326645
+    second: womenThrowing_19
+  - first:
+      213: -1370775893333400797
+    second: womenThrowing_20
+  - first:
+      213: 1406629431206784099
+    second: womenThrowing_21
+  - first:
+      213: -7144584947339981127
+    second: womenThrowing_22
+  - first:
+      213: -347675792023320089
+    second: womenThrowing_23
+  - first:
+      213: -8253459830772825274
+    second: womenThrowing_24
+  - first:
+      213: -8889289610141004475
+    second: womenThrowing_25
+  - first:
+      213: -2614861305505413690
+    second: womenThrowing_26
+  - first:
+      213: 1081618468291682119
+    second: womenThrowing_27
+  - first:
+      213: -4958784487466872511
+    second: womenThrowing_28
+  - first:
+      213: 2366294137914250681
+    second: womenThrowing_29
+  - first:
+      213: -3169894038187981795
+    second: womenThrowing_30
+  - first:
+      213: -7421678863889112936
+    second: womenThrowing_31
+  - first:
+      213: 6213826193777775000
+    second: womenThrowing_32
+  - first:
+      213: 6650906448918934851
+    second: womenThrowing_33
+  - first:
+      213: 5936749118722220827
+    second: womenThrowing_34
+  - first:
+      213: -3647664013871975397
+    second: womenThrowing_35
+  - first:
+      213: -5550923155144079589
+    second: womenThrowing_36
+  - first:
+      213: 3663730877489654235
+    second: womenThrowing_37
+  - first:
+      213: -1934034310502981853
+    second: womenThrowing_38
+  - first:
+      213: -6074830272328023562
+    second: womenThrowing_39
+  - first:
+      213: 1690201826780091353
+    second: womenThrowing_40
+  - first:
+      213: -9175075648773787592
+    second: womenThrowing_41
+  - first:
+      213: -6769700854002741559
+    second: womenThrowing_42
+  - first:
+      213: 2032159021431457734
+    second: womenThrowing_43
+  - first:
+      213: -7737154172403710493
+    second: womenThrowing_44
+  - first:
+      213: -4116301045306915266
+    second: womenThrowing_45
+  - first:
+      213: 2920672210025516469
+    second: womenThrowing_46
+  - first:
+      213: 2243487064425302571
+    second: womenThrowing_47
+  - first:
+      213: 3312677365521857460
+    second: womenThrowing_48
+  - first:
+      213: 5991377715782536962
+    second: womenThrowing_49
+  - first:
+      213: -7214098927950718833
+    second: womenThrowing_50
+  - first:
+      213: 5565478568149583628
+    second: womenThrowing_51
+  - first:
+      213: -1744579789228860351
+    second: womenThrowing_52
+  - first:
+      213: -3483146173169390153
+    second: womenThrowing_53
+  - first:
+      213: -3861300743798901149
+    second: womenThrowing_54
+  - first:
+      213: 5047608160838834846
+    second: womenThrowing_55
+  - first:
+      213: -3280644575917491755
+    second: womenThrowing_56
+  - first:
+      213: -2346051800939973816
+    second: womenThrowing_57
+  - first:
+      213: -2647182901408361224
+    second: womenThrowing_58
+  - first:
+      213: 1717034737277586021
+    second: womenThrowing_59
+  - first:
+      213: -6722313355707526772
+    second: womenThrowing_60
+  - first:
+      213: 784686015390165498
+    second: womenThrowing_61
+  - first:
+      213: 562002650275807248
+    second: womenThrowing_62
+  - first:
+      213: -7731908928140024852
+    second: womenThrowing_63
+  - first:
+      213: -7059568999531710832
+    second: womenThrowing_64
+  - first:
+      213: -6398331515657682193
+    second: womenThrowing_65
+  - first:
+      213: -5873285306229286925
+    second: womenThrowing_66
+  - first:
+      213: -7184059763669563835
+    second: womenThrowing_67
+  - first:
+      213: -7182439786013529220
+    second: womenThrowing_68
+  - first:
+      213: 4627896598719532865
+    second: womenThrowing_69
+  - first:
+      213: -3242504869975254297
+    second: womenThrowing_70
+  - first:
+      213: -5299608196736360253
+    second: womenThrowing_71
+  - first:
+      213: -3167366214734452285
+    second: womenThrowing_72
+  - first:
+      213: -2114183128694150050
+    second: womenThrowing_73
+  - first:
+      213: 1347863558855849908
+    second: womenThrowing_74
+  - first:
+      213: 1791054525498706734
+    second: womenThrowing_75
+  - first:
+      213: -5221290756226921223
+    second: womenThrowing_76
+  - first:
+      213: -6240298038164785551
+    second: womenThrowing_77
+  - first:
+      213: 3955919800853336010
+    second: womenThrowing_78
+  - first:
+      213: -4145325823946947042
+    second: womenThrowing_79
+  - first:
+      213: 6202734008200618400
+    second: womenThrowing_80
+  - first:
+      213: 6653396032701644419
+    second: womenThrowing_81
+  - first:
+      213: -5076949230524340053
+    second: womenThrowing_82
+  - first:
+      213: 6750925288978262459
+    second: womenThrowing_83
+  - first:
+      213: 6765760357101332368
+    second: womenThrowing_84
+  - first:
+      213: 6182257232859488392
+    second: womenThrowing_85
+  - first:
+      213: -7987972228823456795
+    second: womenThrowing_86
+  - first:
+      213: 3325254455884640870
+    second: womenThrowing_87
+  - first:
+      213: -1618230096009467898
+    second: womenThrowing_88
+  - first:
+      213: -43617297349368070
+    second: womenThrowing_89
+  - first:
+      213: 1751425917332502226
+    second: womenThrowing_90
+  - first:
+      213: 2863566238603678428
+    second: womenThrowing_91
+  - first:
+      213: 4846941092711376318
+    second: womenThrowing_92
+  - first:
+      213: -1696458495498796046
+    second: womenThrowing_93
+  - first:
+      213: -5905017932251766132
+    second: womenThrowing_94
+  - first:
+      213: -3250774622459293166
+    second: womenThrowing_95
+  - first:
+      213: 3048267505515551321
+    second: womenThrowing_96
+  - first:
+      213: 3493739003356108968
+    second: womenThrowing_97
+  - first:
+      213: -8561735037466203176
+    second: womenThrowing_98
+  - first:
+      213: -8268781744305149394
+    second: womenThrowing_99
+  - first:
+      213: -5220151180972200250
+    second: womenThrowing_100
+  - first:
+      213: 396087251784580993
+    second: womenThrowing_101
+  - first:
+      213: 5135909460998545254
+    second: womenThrowing_102
+  - first:
+      213: 8314740000502055944
+    second: womenThrowing_103
+  - first:
+      213: -2312853320697940392
+    second: womenThrowing_104
+  - first:
+      213: 5255193955076465250
+    second: womenThrowing_105
+  - first:
+      213: 2316299882533127731
+    second: womenThrowing_106
+  - first:
+      213: -3851038875746641150
+    second: womenThrowing_107
+  - first:
+      213: -431795377523510493
+    second: womenThrowing_108
+  - first:
+      213: -3749551056629927432
+    second: womenThrowing_109
+  - first:
+      213: -1585812703884884514
+    second: womenThrowing_110
+  - first:
+      213: -8709427577298669560
+    second: womenThrowing_111
+  - first:
+      213: 1339594807695635907
+    second: womenThrowing_112
+  - first:
+      213: 1116310539472912899
+    second: womenThrowing_113
+  - first:
+      213: 4443735020070229049
+    second: womenThrowing_114
+  - first:
+      213: -2709237304067850276
+    second: womenThrowing_115
+  - first:
+      213: -1509151147257923658
+    second: womenThrowing_116
+  - first:
+      213: -6245632190031696102
+    second: womenThrowing_117
+  - first:
+      213: 5041642767322623171
+    second: womenThrowing_118
+  - first:
+      213: 7896264944421455961
+    second: womenThrowing_119
+  - first:
+      213: -4442566654194124534
+    second: womenThrowing_120
+  - first:
+      213: 6393524755286020534
+    second: womenThrowing_121
+  - first:
+      213: 976469387527509708
+    second: womenThrowing_122
+  - first:
+      213: 9033537798142371591
+    second: womenThrowing_123
+  - first:
+      213: 5226463279621776473
+    second: womenThrowing_124
+  - first:
+      213: -2992406724186494506
+    second: womenThrowing_125
+  - first:
+      213: -8424161585139438048
+    second: womenThrowing_126
+  - first:
+      213: 3547440574601157423
+    second: womenThrowing_127
+  - first:
+      213: -6072178063668442312
+    second: womenThrowing_128
+  - first:
+      213: -5713264209483214825
+    second: womenThrowing_129
+  - first:
+      213: -1140308444722757189
+    second: womenThrowing_130
+  - first:
+      213: -1652779574839964692
+    second: womenThrowing_131
+  - first:
+      213: -2565790259570573690
+    second: womenThrowing_132
+  - first:
+      213: 3779068933671662611
+    second: womenThrowing_133
+  - first:
+      213: -1502260787935237847
+    second: womenThrowing_134
+  - first:
+      213: 3042123793347528633
+    second: womenThrowing_135
+  - first:
+      213: 5676054423140340082
+    second: womenThrowing_136
+  - first:
+      213: -1869223829489222450
+    second: womenThrowing_137
+  - first:
+      213: -5199363933898089572
+    second: womenThrowing_138
+  - first:
+      213: -9053337493200485066
+    second: womenThrowing_139
+  - first:
+      213: -4460828852536589095
+    second: womenThrowing_140
+  - first:
+      213: -6834945677791983177
+    second: womenThrowing_141
+  - first:
+      213: 2302242077428111677
+    second: womenThrowing_142
+  - first:
+      213: -5574689064321552193
+    second: womenThrowing_143
+  - first:
+      213: 8570655447456012854
+    second: womenThrowing_144
+  - first:
+      213: -6634404288151255556
+    second: womenThrowing_145
+  - first:
+      213: -9017228527566344370
+    second: womenThrowing_146
+  - first:
+      213: 8539637929242998449
+    second: womenThrowing_147
+  - first:
+      213: 8671099899679294799
+    second: womenThrowing_148
+  - first:
+      213: -5653530429498176754
+    second: womenThrowing_149
+  - first:
+      213: 2940102999288077486
+    second: womenThrowing_150
+  - first:
+      213: 7894494441796338589
+    second: womenThrowing_151
+  - first:
+      213: -6200974274335757114
+    second: womenThrowing_152
+  - first:
+      213: 7544984541978379904
+    second: womenThrowing_153
+  - first:
+      213: -5552727023839095177
+    second: womenThrowing_154
+  - first:
+      213: -2412203789149978473
+    second: womenThrowing_155
+  - first:
+      213: -5464020411194490786
+    second: womenThrowing_156
+  - first:
+      213: -5104316017172523803
+    second: womenThrowing_157
+  - first:
+      213: -882598994110134271
+    second: womenThrowing_158
+  - first:
+      213: 1661486201549431182
+    second: womenThrowing_159
+  - first:
+      213: 6959226315849052358
+    second: womenThrowing_160
+  - first:
+      213: 3964043480293954686
+    second: womenThrowing_161
+  - first:
+      213: 8694103860688343631
+    second: womenThrowing_162
+  - first:
+      213: -8022952066679596095
+    second: womenThrowing_163
+  - first:
+      213: -7889794707476966677
+    second: womenThrowing_164
+  - first:
+      213: 3091746933918431462
+    second: womenThrowing_165
+  - first:
+      213: 7684885600399680041
+    second: womenThrowing_166
+  - first:
+      213: 1886661884518469209
+    second: womenThrowing_167
+  - first:
+      213: -3140547214211549673
+    second: womenThrowing_168
+  - first:
+      213: -2522245508147262389
+    second: womenThrowing_169
+  - first:
+      213: -8685208897653082375
+    second: womenThrowing_170
+  - first:
+      213: 1192072180235437408
+    second: womenThrowing_171
+  - first:
+      213: 2845650638039197020
+    second: womenThrowing_172
+  - first:
+      213: -820663692125810743
+    second: womenThrowing_173
+  - first:
+      213: -7809227399780551918
+    second: womenThrowing_174
+  - first:
+      213: 2437674729925509358
+    second: womenThrowing_175
+  - first:
+      213: 556533470099265698
+    second: womenThrowing_176
+  - first:
+      213: -3061302146094152950
+    second: womenThrowing_177
+  - first:
+      213: 8504687317750432026
+    second: womenThrowing_178
+  - first:
+      213: 1466029348484655336
+    second: womenThrowing_179
+  - first:
+      213: -6301414030463463843
+    second: womenThrowing_180
+  - first:
+      213: -6616523452047284493
+    second: womenThrowing_181
+  - first:
+      213: -70825543993219243
+    second: womenThrowing_182
+  - first:
+      213: 5680363232441820032
+    second: womenThrowing_183
+  - first:
+      213: -789825760427551120
+    second: womenThrowing_184
+  - first:
+      213: -615409045145094455
+    second: womenThrowing_185
+  - first:
+      213: -7017657846320906964
+    second: womenThrowing_186
+  - first:
+      213: -5915168726507515711
+    second: womenThrowing_187
+  - first:
+      213: 8066627870571906745
+    second: womenThrowing_188
+  - first:
+      213: -8816946212097061318
+    second: womenThrowing_189
+  - first:
+      213: 8360605230098652584
+    second: womenThrowing_190
+  - first:
+      213: 6484687302557065088
+    second: womenThrowing_191
+  - first:
+      213: 450038907716486012
+    second: womenThrowing_192
+  - first:
+      213: -4988191249607642781
+    second: womenThrowing_193
+  - first:
+      213: -2183917583867208353
+    second: womenThrowing_194
+  - first:
+      213: -5039226282901996985
+    second: womenThrowing_195
+  - first:
+      213: 2363599969450307779
+    second: womenThrowing_196
+  - first:
+      213: -3998789585499106673
+    second: womenThrowing_197
+  - first:
+      213: -2147976431274698899
+    second: womenThrowing_198
+  - first:
+      213: 4725208124340755178
+    second: womenThrowing_199
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: womenThrowing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3136
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26c71b08d3eccc40800000000000000
+      internalID: 5534048559170045484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_1
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3136
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26818e142956f7c0800000000000000
+      internalID: -4037942004225571281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_2
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3136
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b64fc985bd580130800000000000000
+      internalID: 3533176941954680498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_3
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3136
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbbf91dc8cd14100800000000000000
+      internalID: 90595964894559154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2688
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fba2b672d45597a0800000000000000
+      internalID: -6371092834934412299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_5
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2688
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8249359f45bd5a2d0800000000000000
+      internalID: -3267964796580686808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2688
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0ae2e193b58c540800000000000000
+      internalID: 5028369284836794591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_7
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2688
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e34f0c1d5f4e9d0800000000000000
+      internalID: -2745799591554957740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2240
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e776dbce6d07f00800000000000000
+      internalID: 1112625420238814770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2240
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beddd88fe57030770800000000000000
+      internalID: 8575706219921923563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_10
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2240
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b65703f38cc753e0800000000000000
+      internalID: -2064957037035956552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_11
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2240
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc5866990cbd3ec0800000000000000
+      internalID: -3585502978952897360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1792
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe645120e55fa4c0800000000000000
+      internalID: -4274103100231094543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1792
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3cd8458def77ba0800000000000000
+      internalID: -6091119765910338602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_14
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1792
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbf7b2a405f769d0800000000000000
+      internalID: -2780984844619351108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_15
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1792
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478ab3e4c5b8ab110800000000000000
+      internalID: 1277486672878741620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1344
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ccc09680a62d9f0800000000000000
+      internalID: -445176828801528754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_17
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1344
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2cda0c9b38c2d80800000000000000
+      internalID: -8274093581561642325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_18
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1344
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed16f349eb1dcbe0800000000000000
+      internalID: -1455476415889269275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_19
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1344
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa11a7d1d7c42e00800000000000000
+      internalID: 1019159119772326645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323a13376960afce0800000000000000
+      internalID: -1370775893333400797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_21
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 896
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ca0b9d30a558310800000000000000
+      internalID: 1406629431206784099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_22
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 896
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be823218d559dc90800000000000000
+      internalID: -7144584947339981127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_23
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 896
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9827f85becc2bf0800000000000000
+      internalID: -347675792023320089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64384da3302d57d80800000000000000
+      internalID: -8253459830772825274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_25
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 448
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d89f17236e2a480800000000000000
+      internalID: -8889289610141004475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_26
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 448
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c58f6c2f7526bbd0800000000000000
+      internalID: -2614861305505413690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_27
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 448
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f1709244ea20f00800000000000000
+      internalID: 1081618468291682119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141d1da08cbde2bb0800000000000000
+      internalID: -4958784487466872511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_29
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5d7743bf3c6d020800000000000000
+      internalID: 2366294137914250681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_30
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d144d26ca264204d0800000000000000
+      internalID: -3169894038187981795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: womenThrowing_31
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 0
+        width: 768
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8906dd02566e00990800000000000000
+      internalID: -7421678863889112936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a59621acb1a72e845b985182545d32d3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":8.0},"gridSpriteSize":{"x":768.0,"y":448.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      womenThrowing_0: 5534048559170045484
+      womenThrowing_1: -4037942004225571281
+      womenThrowing_10: -2064957037035956552
+      womenThrowing_11: -3585502978952897360
+      womenThrowing_12: -4274103100231094543
+      womenThrowing_13: -6091119765910338602
+      womenThrowing_14: -2780984844619351108
+      womenThrowing_15: 1277486672878741620
+      womenThrowing_16: -445176828801528754
+      womenThrowing_17: -8274093581561642325
+      womenThrowing_18: -1455476415889269275
+      womenThrowing_19: 1019159119772326645
+      womenThrowing_2: 3533176941954680498
+      womenThrowing_20: -1370775893333400797
+      womenThrowing_21: 1406629431206784099
+      womenThrowing_22: -7144584947339981127
+      womenThrowing_23: -347675792023320089
+      womenThrowing_24: -8253459830772825274
+      womenThrowing_25: -8889289610141004475
+      womenThrowing_26: -2614861305505413690
+      womenThrowing_27: 1081618468291682119
+      womenThrowing_28: -4958784487466872511
+      womenThrowing_29: 2366294137914250681
+      womenThrowing_3: 90595964894559154
+      womenThrowing_30: -3169894038187981795
+      womenThrowing_31: -7421678863889112936
+      womenThrowing_4: -6371092834934412299
+      womenThrowing_5: -3267964796580686808
+      womenThrowing_6: 5028369284836794591
+      womenThrowing_7: -2745799591554957740
+      womenThrowing_8: 1112625420238814770
+      womenThrowing_9: 8575706219921923563
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

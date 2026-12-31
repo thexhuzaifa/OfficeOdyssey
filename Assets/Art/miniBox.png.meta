@@ -1,0 +1,592 @@
+fileFormatVersion: 2
+guid: 58c0e1572f926a74297b65d6b63d468f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1707965934308403035
+    second: miniBox_0
+  - first:
+      213: -5684107753064377395
+    second: miniBox_1
+  - first:
+      213: -2041148669580731829
+    second: miniBox_2
+  - first:
+      213: -8971978923037312474
+    second: miniBox_3
+  - first:
+      213: 6425268916714521483
+    second: miniBox_4
+  - first:
+      213: 6574734974246143237
+    second: miniBox_5
+  - first:
+      213: 2737315634211078388
+    second: miniBox_6
+  - first:
+      213: -6715906678237619797
+    second: miniBox_7
+  - first:
+      213: 2586397813141281917
+    second: miniBox_8
+  - first:
+      213: 3360320220850841696
+    second: miniBox_9
+  - first:
+      213: 8624517642540472954
+    second: miniBox_10
+  - first:
+      213: 6671657775881938686
+    second: miniBox_11
+  - first:
+      213: 8794099377990920978
+    second: miniBox_12
+  - first:
+      213: -3768710231018997159
+    second: miniBox_13
+  - first:
+      213: 677499420832590802
+    second: miniBox_14
+  - first:
+      213: 1444881373935246538
+    second: miniBox_15
+  - first:
+      213: 5050048105881677827
+    second: miniBox_16
+  - first:
+      213: -7604392042968908183
+    second: miniBox_17
+  - first:
+      213: 948198889975477875
+    second: miniBox_18
+  - first:
+      213: 1845898228609654482
+    second: miniBox_19
+  - first:
+      213: -4683281938837048601
+    second: miniBox_20
+  - first:
+      213: -5075644200154804750
+    second: miniBox_21
+  - first:
+      213: -4660398862909980014
+    second: miniBox_22
+  - first:
+      213: -662108601421557498
+    second: miniBox_23
+  - first:
+      213: 4314141254771344778
+    second: miniBox_24
+  - first:
+      213: -637880335459198183
+    second: miniBox_25
+  - first:
+      213: 691637393114092865
+    second: miniBox_26
+  - first:
+      213: 1460942559274186937
+    second: miniBox_27
+  - first:
+      213: -3202753547171838701
+    second: miniBox_28
+  - first:
+      213: -5070287710993357175
+    second: miniBox_29
+  - first:
+      213: 6772370264902488673
+    second: miniBox_30
+  - first:
+      213: 3662209370514517238
+    second: miniBox_31
+  - first:
+      213: -6761100902802965083
+    second: miniBox_32
+  - first:
+      213: 2018992862412885981
+    second: miniBox_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: miniBox_0
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 721
+        width: 226
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8541d28061c48e0800000000000000
+      internalID: -1707965934308403035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 717
+        width: 230
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3dd814d1efd11b0800000000000000
+      internalID: -5684107753064377395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_2
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 710
+        width: 255
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a11e779126ca3e0800000000000000
+      internalID: -2041148669580731829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_3
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 715
+        width: 254
+        height: 190
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ab11084b02d7380800000000000000
+      internalID: -8971978923037312474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_4
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 707
+        width: 234
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83c02789042b2950800000000000000
+      internalID: 6425268916714521483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 387
+        width: 227
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5054748ef962e3b50800000000000000
+      internalID: 6574734974246143237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_6
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 384
+        width: 237
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0464ff016ecf520800000000000000
+      internalID: 2737315634211078388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_7
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 342
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba919f2657e4cc2a0800000000000000
+      internalID: -6715906678237619797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_8
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 342
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c12249b1bb4e320800000000000000
+      internalID: 2586397813141281917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_9
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 342
+        width: 307
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0686067ef6142ae20800000000000000
+      internalID: 3360320220850841696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_10
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 73
+        width: 236
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ad6bae91170b770800000000000000
+      internalID: 8624517642540472954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_11
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 74
+        width: 224
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef66a62366d769c50800000000000000
+      internalID: 6671657775881938686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_12
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 71
+        width: 228
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21be1a88acaea0a70800000000000000
+      internalID: 8794099377990920978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_13
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 68
+        width: 244
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a7bba230ad2bbc0800000000000000
+      internalID: -3768710231018997159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: miniBox_14
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1
+        width: 307
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db624a3226f66900800000000000000
+      internalID: 677499420832590802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 07abcab6b152a5f4da8dea12924357fe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":3.0},"gridSpriteSize":{"x":307.0,"y":341.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      miniBox_0: -1707965934308403035
+      miniBox_1: -5684107753064377395
+      miniBox_10: 8624517642540472954
+      miniBox_11: 6671657775881938686
+      miniBox_12: 8794099377990920978
+      miniBox_13: -3768710231018997159
+      miniBox_14: 677499420832590802
+      miniBox_2: -2041148669580731829
+      miniBox_3: -8971978923037312474
+      miniBox_4: 6425268916714521483
+      miniBox_5: 6574734974246143237
+      miniBox_6: 2737315634211078388
+      miniBox_7: -6715906678237619797
+      miniBox_8: 2586397813141281917
+      miniBox_9: 3360320220850841696
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

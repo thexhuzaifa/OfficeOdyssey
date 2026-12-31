@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 4542af09683909747a7cbc13a1ff779c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1429844163138982382
+    second: lvl6Collectibles_0
+  - first:
+      213: -6493233147876114858
+    second: lvl6Collectibles_1
+  - first:
+      213: -6234298895595837047
+    second: lvl6Collectibles_2
+  - first:
+      213: 4387375792783687253
+    second: lvl6Collectibles_3
+  - first:
+      213: 1265027512069001770
+    second: lvl6Collectibles_4
+  - first:
+      213: -3366676685026865880
+    second: lvl6Collectibles_5
+  - first:
+      213: -4419129002593161419
+    second: lvl6Collectibles_6
+  - first:
+      213: -3553572168820838773
+    second: lvl6Collectibles_7
+  - first:
+      213: -938350120684753432
+    second: lvl6Collectibles_8
+  - first:
+      213: -951084061572884033
+    second: lvl6Collectibles_9
+  - first:
+      213: 2573817369957889427
+    second: lvl6Collectibles_10
+  - first:
+      213: -3365114492655782759
+    second: lvl6Collectibles_11
+  - first:
+      213: 5179105264309494277
+    second: lvl6Collectibles_12
+  - first:
+      213: -5896634359375686244
+    second: lvl6Collectibles_13
+  - first:
+      213: 3690469574381399498
+    second: lvl6Collectibles_14
+  - first:
+      213: 2291842848168696299
+    second: lvl6Collectibles_15
+  - first:
+      213: -6429085437628700547
+    second: lvl6Collectibles_16
+  - first:
+      213: 8841467923495294331
+    second: lvl6Collectibles_17
+  - first:
+      213: 7250594973678853861
+    second: lvl6Collectibles_18
+  - first:
+      213: 4494887937995789489
+    second: lvl6Collectibles_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lvl6Collectibles_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 654
+        width: 254
+        height: 357
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee19014d0b3d7d310800000000000000
+      internalID: 1429844163138982382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_1
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 625
+        width: 246
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e7d09cad663e5a0800000000000000
+      internalID: -6493233147876114858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_2
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 617
+        width: 227
+        height: 367
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98966686f225b79a0800000000000000
+      internalID: -6234298895595837047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_3
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1
+        width: 295
+        height: 1023
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ef409c90713ec30800000000000000
+      internalID: 4387375792783687253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_4
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 675
+        width: 259
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2218ffd1d74e8110800000000000000
+      internalID: 1265027512069001770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_5
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 390
+        width: 229
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d426374692741d0800000000000000
+      internalID: -3366676685026865880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_6
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 520
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53feecfe5991ca2c0800000000000000
+      internalID: -4419129002593161419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_7
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 1
+        width: 283
+        height: 621
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e28b9a0fc2faec0800000000000000
+      internalID: -3553572168820838773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_8
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 381
+        width: 245
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ede3ad698f4af2f0800000000000000
+      internalID: -938350120684753432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_9
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 405
+        width: 205
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb99966c5121dc2f0800000000000000
+      internalID: -951084061572884033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_10
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 403
+        width: 201
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395f115e24908b320800000000000000
+      internalID: 2573817369957889427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_11
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 372
+        height: 331
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994bbb4b236bc41d0800000000000000
+      internalID: -3365114492655782759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_12
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 287
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502e58d3cc0efd740800000000000000
+      internalID: 5179105264309494277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_13
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 287
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c959c07ba42fa2ea0800000000000000
+      internalID: -5896634359375686244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_14
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 279
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acde363668e273330800000000000000
+      internalID: 3690469574381399498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_15
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 13
+        width: 227
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be95d1e7de24ecf10800000000000000
+      internalID: 2291842848168696299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_16
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 115
+        width: 182
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7821837bdc47c6a0800000000000000
+      internalID: -6429085437628700547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_17
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 115
+        width: 203
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7592f87b3433ba70800000000000000
+      internalID: 8841467923495294331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_18
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 222
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee5c5896b94f9460800000000000000
+      internalID: 7250594973678853861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lvl6Collectibles_19
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 126
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b45d61c3cc016e30800000000000000
+      internalID: 4494887937995789489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lvl6Collectibles_0: 1429844163138982382
+      lvl6Collectibles_1: -6493233147876114858
+      lvl6Collectibles_10: 2573817369957889427
+      lvl6Collectibles_11: -3365114492655782759
+      lvl6Collectibles_12: 5179105264309494277
+      lvl6Collectibles_13: -5896634359375686244
+      lvl6Collectibles_14: 3690469574381399498
+      lvl6Collectibles_15: 2291842848168696299
+      lvl6Collectibles_16: -6429085437628700547
+      lvl6Collectibles_17: 8841467923495294331
+      lvl6Collectibles_18: 7250594973678853861
+      lvl6Collectibles_19: 4494887937995789489
+      lvl6Collectibles_2: -6234298895595837047
+      lvl6Collectibles_3: 4387375792783687253
+      lvl6Collectibles_4: 1265027512069001770
+      lvl6Collectibles_5: -3366676685026865880
+      lvl6Collectibles_6: -4419129002593161419
+      lvl6Collectibles_7: -3553572168820838773
+      lvl6Collectibles_8: -938350120684753432
+      lvl6Collectibles_9: -951084061572884033
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

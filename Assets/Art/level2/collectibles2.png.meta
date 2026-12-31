@@ -1,0 +1,359 @@
+fileFormatVersion: 2
+guid: 69642f1d9d607964eab8331db4a00aa7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3333422714576401413
+    second: collectibles2_0
+  - first:
+      213: 3227631040751268625
+    second: collectibles2_1
+  - first:
+      213: -2419067424534205760
+    second: collectibles2_2
+  - first:
+      213: 5169640112652525001
+    second: collectibles2_3
+  - first:
+      213: -3435732591474938108
+    second: collectibles2_4
+  - first:
+      213: -4829272595108222071
+    second: collectibles2_5
+  - first:
+      213: -3172933829300015686
+    second: collectibles2_6
+  - first:
+      213: -1237234178185769097
+    second: collectibles2_7
+  - first:
+      213: -6271364398803152033
+    second: collectibles2_8
+  - first:
+      213: -1809843051999031451
+    second: collectibles2_9
+  - first:
+      213: -1134027889750995468
+    second: collectibles2_10
+  - first:
+      213: -6410810734458293283
+    second: collectibles2_11
+  - first:
+      213: -6919879263117200951
+    second: collectibles2_12
+  - first:
+      213: 2749001867628147093
+    second: collectibles2_13
+  - first:
+      213: 7548887721466140203
+    second: collectibles2_14
+  - first:
+      213: 3013457872241231203
+    second: collectibles2_15
+  - first:
+      213: -8321619560540616508
+    second: collectibles2_16
+  - first:
+      213: -2133808047432348300
+    second: collectibles2_17
+  - first:
+      213: -4054658740709833488
+    second: collectibles2_18
+  - first:
+      213: 5311541342663793848
+    second: collectibles2_19
+  - first:
+      213: 8338231929603403837
+    second: collectibles2_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: collectibles2_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 667
+        width: 404
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5047b843c42b24e20800000000000000
+      internalID: 3333422714576401413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collectibles2_2
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 651
+        width: 358
+        height: 268
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca6be08efebd6ed0800000000000000
+      internalID: -2419067424534205760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collectibles2_5
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 641
+        width: 348
+        height: 296
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bab0d492afafcb0800000000000000
+      internalID: -4829272595108222071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collectibles2_15
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 205
+        width: 412
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3650b8408f3f1d920800000000000000
+      internalID: 3013457872241231203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collectibles2_16
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 205
+        width: 337
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8c80a791ba38c80800000000000000
+      internalID: -8321619560540616508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: collectibles2_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 179
+        width: 365
+        height: 268
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dcce1e2e03362e0800000000000000
+      internalID: -2133808047432348300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b9b977f72c313b34886b631411bbe891
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      collectibles2_0: 3333422714576401413
+      collectibles2_1: 3227631040751268625
+      collectibles2_10: -1134027889750995468
+      collectibles2_11: -6410810734458293283
+      collectibles2_12: -6919879263117200951
+      collectibles2_13: 2749001867628147093
+      collectibles2_14: 7548887721466140203
+      collectibles2_15: 3013457872241231203
+      collectibles2_16: -8321619560540616508
+      collectibles2_17: -2133808047432348300
+      collectibles2_18: -4054658740709833488
+      collectibles2_19: 5311541342663793848
+      collectibles2_2: -2419067424534205760
+      collectibles2_20: 8338231929603403837
+      collectibles2_3: 5169640112652525001
+      collectibles2_4: -3435732591474938108
+      collectibles2_5: -4829272595108222071
+      collectibles2_6: -3172933829300015686
+      collectibles2_7: -1237234178185769097
+      collectibles2_8: -6271364398803152033
+      collectibles2_9: -1809843051999031451
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

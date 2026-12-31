@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - time
+  - file
+  - obstacle
+  - die
+  - win
+  - box
+  - platform
+  - complete
+  - checkpoint
+  - block
+  - obj1
+  - obj2
+  - obj3
+  - airport
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - MiniGame
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: background
+    uniqueID: 450858447
+    locked: 0
+  - name: obstacles
+    uniqueID: 646050775
+    locked: 0
+  - name: player
+    uniqueID: 441336817
+    locked: 0
+  m_RenderingLayers:
+  - Default

@@ -1,0 +1,3380 @@
+fileFormatVersion: 2
+guid: 7020a482d10fdaf44ab9eda3974d5026
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2879892280154223006
+    second: difficultyUI_0
+  - first:
+      213: -5643179127321524776
+    second: difficultyUI_1
+  - first:
+      213: 3138448486043495498
+    second: difficultyUI_2
+  - first:
+      213: -1108478281627782712
+    second: difficultyUI_3
+  - first:
+      213: 2699708467098407711
+    second: difficultyUI_4
+  - first:
+      213: -1047717307799140386
+    second: difficultyUI_5
+  - first:
+      213: -354192785373765852
+    second: difficultyUI_6
+  - first:
+      213: -5101201257792734992
+    second: difficultyUI_7
+  - first:
+      213: 6445726345906062393
+    second: difficultyUI_8
+  - first:
+      213: -1692239864314395206
+    second: difficultyUI_9
+  - first:
+      213: -4685506830676129366
+    second: difficultyUI_10
+  - first:
+      213: -4620629982461897664
+    second: difficultyUI_11
+  - first:
+      213: -1065636132040101616
+    second: difficultyUI_12
+  - first:
+      213: -6723259620041696640
+    second: difficultyUI_13
+  - first:
+      213: 694270019334468249
+    second: difficultyUI_14
+  - first:
+      213: -9008136341996515428
+    second: difficultyUI_15
+  - first:
+      213: 2641874582368249576
+    second: difficultyUI_16
+  - first:
+      213: 1137878624832888526
+    second: difficultyUI_17
+  - first:
+      213: -8716531475706408799
+    second: difficultyUI_18
+  - first:
+      213: -7286430792480423747
+    second: difficultyUI_19
+  - first:
+      213: -8821730945142591811
+    second: difficultyUI_20
+  - first:
+      213: -1623418956525365401
+    second: difficultyUI_21
+  - first:
+      213: -8604288267682270589
+    second: difficultyUI_22
+  - first:
+      213: -3163734746384171418
+    second: difficultyUI_23
+  - first:
+      213: 6882615703953791493
+    second: difficultyUI_24
+  - first:
+      213: 3568166797692010108
+    second: difficultyUI_25
+  - first:
+      213: 6197063499753644327
+    second: difficultyUI_26
+  - first:
+      213: 4589293827962128364
+    second: difficultyUI_27
+  - first:
+      213: 2443063953409274875
+    second: difficultyUI_28
+  - first:
+      213: -6543975258843973780
+    second: difficultyUI_29
+  - first:
+      213: -3850096174050783762
+    second: difficultyUI_30
+  - first:
+      213: -6111013059275473961
+    second: difficultyUI_31
+  - first:
+      213: 5434044216273546965
+    second: difficultyUI_32
+  - first:
+      213: -1125078224258245722
+    second: difficultyUI_33
+  - first:
+      213: 9132010230984621087
+    second: difficultyUI_34
+  - first:
+      213: 8735640335307366667
+    second: difficultyUI_35
+  - first:
+      213: -1816616198070170724
+    second: difficultyUI_36
+  - first:
+      213: 761097196718123
+    second: difficultyUI_37
+  - first:
+      213: 1827030330291847137
+    second: difficultyUI_38
+  - first:
+      213: -1371698534749805240
+    second: difficultyUI_39
+  - first:
+      213: -3026354610996823970
+    second: difficultyUI_40
+  - first:
+      213: -2864579446614347386
+    second: difficultyUI_41
+  - first:
+      213: -2828428653592263979
+    second: difficultyUI_42
+  - first:
+      213: -8337118890895569093
+    second: difficultyUI_43
+  - first:
+      213: 967164220934928871
+    second: difficultyUI_44
+  - first:
+      213: -936888975750981803
+    second: difficultyUI_45
+  - first:
+      213: 2589035942625701447
+    second: difficultyUI_46
+  - first:
+      213: 4352349134056088832
+    second: difficultyUI_47
+  - first:
+      213: -59873772973536141
+    second: difficultyUI_48
+  - first:
+      213: -2606771902977339061
+    second: difficultyUI_49
+  - first:
+      213: 6417751622570310616
+    second: difficultyUI_50
+  - first:
+      213: -2527370702238886274
+    second: difficultyUI_51
+  - first:
+      213: -8794778560463950085
+    second: difficultyUI_52
+  - first:
+      213: 6454614804161297593
+    second: difficultyUI_53
+  - first:
+      213: 4915244572827838364
+    second: difficultyUI_54
+  - first:
+      213: -8654467111368416443
+    second: difficultyUI_55
+  - first:
+      213: -2003899705457962900
+    second: difficultyUI_56
+  - first:
+      213: 1414135187094216885
+    second: difficultyUI_57
+  - first:
+      213: -8337403983393835130
+    second: difficultyUI_58
+  - first:
+      213: 779459031949157475
+    second: difficultyUI_59
+  - first:
+      213: -7527823026776114497
+    second: difficultyUI_60
+  - first:
+      213: 2877987338303302947
+    second: difficultyUI_61
+  - first:
+      213: 36073446532749094
+    second: difficultyUI_62
+  - first:
+      213: 6878941516865193485
+    second: difficultyUI_63
+  - first:
+      213: 5626182464013619319
+    second: difficultyUI_64
+  - first:
+      213: -7635970319245470724
+    second: difficultyUI_65
+  - first:
+      213: -353022435091242864
+    second: difficultyUI_66
+  - first:
+      213: -6063647173510249084
+    second: difficultyUI_67
+  - first:
+      213: 5789168076543673971
+    second: difficultyUI_68
+  - first:
+      213: 6282854317257839142
+    second: difficultyUI_69
+  - first:
+      213: 5908599221614940273
+    second: difficultyUI_70
+  - first:
+      213: 957139840305919176
+    second: difficultyUI_71
+  - first:
+      213: -8136860498068630244
+    second: difficultyUI_72
+  - first:
+      213: 5894397742464078292
+    second: difficultyUI_73
+  - first:
+      213: -4829445821857874230
+    second: difficultyUI_74
+  - first:
+      213: 4655776106480360140
+    second: difficultyUI_75
+  - first:
+      213: 2907313683164881475
+    second: difficultyUI_76
+  - first:
+      213: 8812909660497514378
+    second: difficultyUI_77
+  - first:
+      213: -8559431381724347990
+    second: difficultyUI_78
+  - first:
+      213: 4979115093851991162
+    second: difficultyUI_79
+  - first:
+      213: 4433500652736565405
+    second: difficultyUI_80
+  - first:
+      213: -7890589152814960254
+    second: difficultyUI_81
+  - first:
+      213: 8612513128327305457
+    second: difficultyUI_82
+  - first:
+      213: -3017553895446121176
+    second: difficultyUI_83
+  - first:
+      213: -7787687776385591951
+    second: difficultyUI_84
+  - first:
+      213: -2575188369868855834
+    second: difficultyUI_85
+  - first:
+      213: -88512675379623900
+    second: difficultyUI_86
+  - first:
+      213: 8466153825617439558
+    second: difficultyUI_87
+  - first:
+      213: -258156489810079954
+    second: difficultyUI_88
+  - first:
+      213: 2609253425992508736
+    second: difficultyUI_89
+  - first:
+      213: 2192922036810511484
+    second: difficultyUI_90
+  - first:
+      213: 9086025555674629609
+    second: difficultyUI_91
+  - first:
+      213: -3076229723500619810
+    second: difficultyUI_92
+  - first:
+      213: 6233382037788647980
+    second: difficultyUI_93
+  - first:
+      213: 6572140888674137107
+    second: difficultyUI_94
+  - first:
+      213: -2251559003895758382
+    second: difficultyUI_95
+  - first:
+      213: 7634912429019628791
+    second: difficultyUI_96
+  - first:
+      213: 8711124553023977857
+    second: difficultyUI_97
+  - first:
+      213: -3008719379783667221
+    second: difficultyUI_98
+  - first:
+      213: 8757638524487192076
+    second: difficultyUI_99
+  - first:
+      213: 7708577910442294214
+    second: difficultyUI_100
+  - first:
+      213: -6963987694612269749
+    second: difficultyUI_101
+  - first:
+      213: 7046673069136089960
+    second: difficultyUI_102
+  - first:
+      213: -2360633360998217082
+    second: difficultyUI_103
+  - first:
+      213: -4743206770931102854
+    second: difficultyUI_104
+  - first:
+      213: 300949956996064523
+    second: difficultyUI_105
+  - first:
+      213: 6065891668987692457
+    second: difficultyUI_106
+  - first:
+      213: 4127197409829944844
+    second: difficultyUI_107
+  - first:
+      213: -3917559712414703261
+    second: difficultyUI_108
+  - first:
+      213: -5485380109942626853
+    second: difficultyUI_109
+  - first:
+      213: 1326834011812391460
+    second: difficultyUI_110
+  - first:
+      213: 2005022198519086170
+    second: difficultyUI_111
+  - first:
+      213: 8618386807845134625
+    second: difficultyUI_112
+  - first:
+      213: -9112890229231780379
+    second: difficultyUI_113
+  - first:
+      213: -6881671504534717361
+    second: difficultyUI_114
+  - first:
+      213: -7612405702248331258
+    second: difficultyUI_115
+  - first:
+      213: 8083115511973523010
+    second: difficultyUI_116
+  - first:
+      213: 7186387547960337457
+    second: difficultyUI_117
+  - first:
+      213: 3400470219700754638
+    second: difficultyUI_118
+  - first:
+      213: 90510008436866783
+    second: difficultyUI_119
+  - first:
+      213: 6144378831529855921
+    second: difficultyUI_120
+  - first:
+      213: 1604021937707900149
+    second: difficultyUI_121
+  - first:
+      213: -3349129053286322563
+    second: difficultyUI_122
+  - first:
+      213: 8748484245056583774
+    second: difficultyUI_123
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: difficultyUI_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 89
+        height: 1022
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e917bfd35ce67f720800000000000000
+      internalID: 2879892280154223006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_1
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 407
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d50a188b766fa1b0800000000000000
+      internalID: -5643179127321524776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_2
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 553
+        width: 36
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c2c7415420e8b20800000000000000
+      internalID: 3138448486043495498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_3
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 755
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1375630e4ed90f0800000000000000
+      internalID: -1108478281627782712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_4
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 672
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13d3821c8a477520800000000000000
+      internalID: 2699708467098407711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_5
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 390
+        width: 92
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed78a9bd8a2c571f0800000000000000
+      internalID: -1047717307799140386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_6
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 753
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f5acdc987a51bf0800000000000000
+      internalID: -354192785373765852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 687
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8fc7dbb74e439b0800000000000000
+      internalID: -5101201257792734992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_8
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 676
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9348b1fe5f1d37950800000000000000
+      internalID: 6445726345906062393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_9
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 672
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab509cc2fc4f388e0800000000000000
+      internalID: -1692239864314395206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_10
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 611
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa902e4cc5cb9feb0800000000000000
+      internalID: -4685506830676129366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_11
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 595
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044d6d8138930efb0800000000000000
+      internalID: -4620629982461897664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_12
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 671
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011bde975991631f0800000000000000
+      internalID: -1065636132040101616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_13
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 910
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08adfa63ffe22b2a0800000000000000
+      internalID: -6723259620041696640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_14
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 610
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99272a877ea82a900800000000000000
+      internalID: 694270019334468249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_15
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 591
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fc20f59bbacf280800000000000000
+      internalID: -9008136341996515428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_16
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 532
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e661377fe2d9a420800000000000000
+      internalID: 2641874582368249576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 974
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece9cae949e8acf00800000000000000
+      internalID: 1137878624832888526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_18
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 838
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a012051ec8a80780800000000000000
+      internalID: -8716531475706408799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_19
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 823
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db08cb5acc561ea90800000000000000
+      internalID: -7286430792480423747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_20
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 814
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe64b6e17ae29580800000000000000
+      internalID: -8821730945142591811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_21
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 790
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7679bae6f057879e0800000000000000
+      internalID: -1623418956525365401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_22
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 774
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382bcb3786d679880800000000000000
+      internalID: -8604288267682270589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_23
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 766
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ef536a2082814d0800000000000000
+      internalID: -3163734746384171418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_24
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 724
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ad0bf5486f38f50800000000000000
+      internalID: 6882615703953791493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_25
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 710
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e76cb2ccca48130800000000000000
+      internalID: 3568166797692010108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_26
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 691
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721ea596b64600650800000000000000
+      internalID: 6197063499753644327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_27
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 660
+        width: 10
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce74391eb6270bf30800000000000000
+      internalID: 4589293827962128364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_28
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 606
+        width: 11
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf37582c8b187e120800000000000000
+      internalID: 2443063953409274875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_29
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 526
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67f8ad6c212f25a0800000000000000
+      internalID: -6543975258843973780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_30
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 510
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedcc9aade5b19ac0800000000000000
+      internalID: -3850096174050783762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_31
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 477
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbbc180002513ba0800000000000000
+      internalID: -6111013059275473961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_32
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 470
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de20c48c6a996b40800000000000000
+      internalID: 5434044216273546965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_33
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 462
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab5f82e05be260f0800000000000000
+      internalID: -1125078224258245722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_34
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 438
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c321febea6bbe70800000000000000
+      internalID: 9132010230984621087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_35
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 373
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01e19ff99a3b3970800000000000000
+      internalID: 8735640335307366667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_36
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 356
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b8ec451351ac6e0800000000000000
+      internalID: -1816616198070170724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_37
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 332
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28cc00c634b20000800000000000000
+      internalID: 761097196718123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_38
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 308
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eff8e6c76aea5910800000000000000
+      internalID: 1827030330291847137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_39
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 270
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8456051437fb6fce0800000000000000
+      internalID: -1371698534749805240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_40
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 246
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e583b2ff38a3006d0800000000000000
+      internalID: -3026354610996823970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_41
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 206
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681baa5ab28fe38d0800000000000000
+      internalID: -2864579446614347386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_42
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 198
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2c81e00276fb8d0800000000000000
+      internalID: -2828428653592263979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_43
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 180
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f88f96a8a9c4c80800000000000000
+      internalID: -8337118890895569093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_44
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 163
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e93b441cbe0c6d00800000000000000
+      internalID: 967164220934928871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_45
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 158
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557126eb0708ff2f0800000000000000
+      internalID: -936888975750981803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_46
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 142
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e6ce6f87a1ee320800000000000000
+      internalID: 2589035942625701447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_47
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 99
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00564e94a76a66c30800000000000000
+      internalID: 4352349134056088832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_48
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 77
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ccc86ee194b2ff0800000000000000
+      internalID: -59873772973536141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_49
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b411198f3c2e2dbd0800000000000000
+      internalID: -2606771902977339061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_50
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 591
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db7df7191f601950800000000000000
+      internalID: 6417751622570310616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_51
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 227
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e765255acb9fcecd0800000000000000
+      internalID: -2527370702238886274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_52
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 734
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe2359fe7ba2f580800000000000000
+      internalID: -8794778560463950085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_53
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 566
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcf20467f5639950800000000000000
+      internalID: 6454614804161297593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_54
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 446
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97e19b95e4763440800000000000000
+      internalID: 4915244572827838364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_55
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 379
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543a59af30825e780800000000000000
+      internalID: -8654467111368416443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_56
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 350
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c601ba2c5d7b034e0800000000000000
+      internalID: -2003899705457962900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_57
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 317
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0a123d57400a310800000000000000
+      internalID: 1414135187094216885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_58
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 286
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68732e420479b4c80800000000000000
+      internalID: -8337403983393835130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_59
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 236
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364ac4c1cd131da00800000000000000
+      internalID: 779459031949157475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_60
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 172
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaf00d57dcc78790800000000000000
+      internalID: -7527823026776114497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_61
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32de3a76c3aa0f720800000000000000
+      internalID: 2877987338303302947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_62
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 702
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6279866cb98208000800000000000000
+      internalID: 36073446532749094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_63
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 486
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d06cf670dd8e67f50800000000000000
+      internalID: 6878941516865193485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_64
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 221
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77050196427341e40800000000000000
+      internalID: 5626182464013619319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_65
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 214
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf392f5a375970690800000000000000
+      internalID: -7635970319245470724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_66
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 555
+        width: 62
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090a4a637ffc91bf0800000000000000
+      internalID: -353022435091242864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_67
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 1032
+        height: 1024
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485ce93b50999dba0800000000000000
+      internalID: -6063647173510249084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_68
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 672
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376ca6b71b1475050800000000000000
+      internalID: 5789168076543673971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_69
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 655
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622deaba6be213750800000000000000
+      internalID: 6282854317257839142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_70
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 685
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170128cdfaf8ff150800000000000000
+      internalID: 5908599221614940273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_71
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 677
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c4fec51d91784d00800000000000000
+      internalID: 957139840305919176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_72
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 639
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1516b9ec70141f80800000000000000
+      internalID: -8136860498068630244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_73
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 731
+        width: 111
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d19f64548b1dc150800000000000000
+      internalID: 5894397742464078292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_74
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 677
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceba2ecc9c5afcb0800000000000000
+      internalID: -4829445821857874230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_75
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 594
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca538493b3ac9040800000000000000
+      internalID: 4655776106480360140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_76
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 695
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342eca7246ad85820800000000000000
+      internalID: 2907313683164881475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_77
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 730
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f0097b4aebd4a70800000000000000
+      internalID: 8812909660497514378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_78
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 675
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa14df4128ac63980800000000000000
+      internalID: -8559431381724347990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_79
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 584
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c65d02cce591540800000000000000
+      internalID: 4979115093851991162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_80
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 573
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9053dd9a55f68d30800000000000000
+      internalID: 4433500652736565405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_81
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 557
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281f9edb8fefe7290800000000000000
+      internalID: -7890589152814960254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_82
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 717
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f856552f0bc58770800000000000000
+      internalID: 8612513128327305457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_83
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 712
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 825765348be7f16d0800000000000000
+      internalID: -3017553895446121176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_84
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 560
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17592e27a339ce390800000000000000
+      internalID: -7787687776385591951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_85
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 145
+        width: 55
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5ef3052d7134cd0800000000000000
+      internalID: -2575188369868855834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_86
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 784
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428c0e1d03a85cef0800000000000000
+      internalID: -88512675379623900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_87
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 791
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bedbd7c02dd7570800000000000000
+      internalID: 8466153825617439558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_88
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 793
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f88605a08da6cf0800000000000000
+      internalID: -258156489810079954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_89
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 323
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0452141aa2ee53420800000000000000
+      internalID: 2609253425992508736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_90
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 783
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74773059f2de6e10800000000000000
+      internalID: 2192922036810511484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_91
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 39
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e58b126a1c081e70800000000000000
+      internalID: 9086025555674629609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_92
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 119
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed75f337d590f45d0800000000000000
+      internalID: -3076229723500619810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_93
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 104
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2261bfffeb618650800000000000000
+      internalID: 6233382037788647980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_94
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 191
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314fd3b415fe43b50800000000000000
+      internalID: 6572140888674137107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_95
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 147
+        width: 51
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d106f5e30bd0c0e0800000000000000
+      internalID: -2251559003895758382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_96
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 129
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f40ee61768a4f960800000000000000
+      internalID: 7634912429019628791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_97
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 687
+        width: 111
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1897d21a0a124e870800000000000000
+      internalID: 8711124553023977857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_98
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 223
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1392b3aa1ee36d0800000000000000
+      internalID: -3008719379783667221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_99
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 193
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ec55b86d1698970800000000000000
+      internalID: 8757638524487192076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_100
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 686
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbf55b84ce5afa60800000000000000
+      internalID: 7708577910442294214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_101
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 677
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b45b17aa612fa5f90800000000000000
+      internalID: -6963987694612269749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_102
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 672
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8631b2e42dfcac160800000000000000
+      internalID: 7046673069136089960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_103
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 579
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ac3c027785d3fd0800000000000000
+      internalID: -2360633360998217082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_104
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 841
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b8c6a829ebc2eb0800000000000000
+      internalID: -4743206770931102854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_105
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 830
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b056be134603d2400800000000000000
+      internalID: 300949956996064523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_106
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 329
+        width: 169
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a54300a5506e2450800000000000000
+      internalID: 6065891668987692457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_107
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 843
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e73da6d20c64930800000000000000
+      internalID: 4127197409829944844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_108
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 823
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361e32b923802a9c0800000000000000
+      internalID: -3917559712414703261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_109
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 685
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd560e05ad300e3b0800000000000000
+      internalID: -5485380109942626853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_110
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 663
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42aebfdf08cd96210800000000000000
+      internalID: 1326834011812391460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_111
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 638
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cb085011543db10800000000000000
+      internalID: 2005022198519086170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_112
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 664
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121a58ab329aa9770800000000000000
+      internalID: 8618386807845134625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_113
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 811
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edf2816e92888180800000000000000
+      internalID: -9112890229231780379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_114
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 731
+        width: 15
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4cb74f2a346f70a0800000000000000
+      internalID: -6881671504534717361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_115
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 682
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6088457985d4b5690800000000000000
+      internalID: -7612405702248331258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_116
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 631
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ea1a16bbefc2070800000000000000
+      internalID: 8083115511973523010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_117
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 719
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1346776566d2bb360800000000000000
+      internalID: 7186387547960337457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_118
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 807
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8de8af5a5e03f20800000000000000
+      internalID: 3400470219700754638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_119
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 703
+        width: 63
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde3f758f5e814100800000000000000
+      internalID: 90510008436866783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_120
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 650
+        width: 52
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb44c23ef7354550800000000000000
+      internalID: 6144378831529855921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_121
+      rect:
+        serializedVersion: 2
+        x: 1501
+        y: 641
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc53013471a24610800000000000000
+      internalID: 1604021937707900149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_122
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 626
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7eade7ded08581d0800000000000000
+      internalID: -3349129053286322563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: difficultyUI_123
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 655
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58f2b5c11cd86970800000000000000
+      internalID: 8748484245056583774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      difficultyUI_0: 2879892280154223006
+      difficultyUI_1: -5643179127321524776
+      difficultyUI_10: -4685506830676129366
+      difficultyUI_100: 7708577910442294214
+      difficultyUI_101: -6963987694612269749
+      difficultyUI_102: 7046673069136089960
+      difficultyUI_103: -2360633360998217082
+      difficultyUI_104: -4743206770931102854
+      difficultyUI_105: 300949956996064523
+      difficultyUI_106: 6065891668987692457
+      difficultyUI_107: 4127197409829944844
+      difficultyUI_108: -3917559712414703261
+      difficultyUI_109: -5485380109942626853
+      difficultyUI_11: -4620629982461897664
+      difficultyUI_110: 1326834011812391460
+      difficultyUI_111: 2005022198519086170
+      difficultyUI_112: 8618386807845134625
+      difficultyUI_113: -9112890229231780379
+      difficultyUI_114: -6881671504534717361
+      difficultyUI_115: -7612405702248331258
+      difficultyUI_116: 8083115511973523010
+      difficultyUI_117: 7186387547960337457
+      difficultyUI_118: 3400470219700754638
+      difficultyUI_119: 90510008436866783
+      difficultyUI_12: -1065636132040101616
+      difficultyUI_120: 6144378831529855921
+      difficultyUI_121: 1604021937707900149
+      difficultyUI_122: -3349129053286322563
+      difficultyUI_123: 8748484245056583774
+      difficultyUI_13: -6723259620041696640
+      difficultyUI_14: 694270019334468249
+      difficultyUI_15: -9008136341996515428
+      difficultyUI_16: 2641874582368249576
+      difficultyUI_17: 1137878624832888526
+      difficultyUI_18: -8716531475706408799
+      difficultyUI_19: -7286430792480423747
+      difficultyUI_2: 3138448486043495498
+      difficultyUI_20: -8821730945142591811
+      difficultyUI_21: -1623418956525365401
+      difficultyUI_22: -8604288267682270589
+      difficultyUI_23: -3163734746384171418
+      difficultyUI_24: 6882615703953791493
+      difficultyUI_25: 3568166797692010108
+      difficultyUI_26: 6197063499753644327
+      difficultyUI_27: 4589293827962128364
+      difficultyUI_28: 2443063953409274875
+      difficultyUI_29: -6543975258843973780
+      difficultyUI_3: -1108478281627782712
+      difficultyUI_30: -3850096174050783762
+      difficultyUI_31: -6111013059275473961
+      difficultyUI_32: 5434044216273546965
+      difficultyUI_33: -1125078224258245722
+      difficultyUI_34: 9132010230984621087
+      difficultyUI_35: 8735640335307366667
+      difficultyUI_36: -1816616198070170724
+      difficultyUI_37: 761097196718123
+      difficultyUI_38: 1827030330291847137
+      difficultyUI_39: -1371698534749805240
+      difficultyUI_4: 2699708467098407711
+      difficultyUI_40: -3026354610996823970
+      difficultyUI_41: -2864579446614347386
+      difficultyUI_42: -2828428653592263979
+      difficultyUI_43: -8337118890895569093
+      difficultyUI_44: 967164220934928871
+      difficultyUI_45: -936888975750981803
+      difficultyUI_46: 2589035942625701447
+      difficultyUI_47: 4352349134056088832
+      difficultyUI_48: -59873772973536141
+      difficultyUI_49: -2606771902977339061
+      difficultyUI_5: -1047717307799140386
+      difficultyUI_50: 6417751622570310616
+      difficultyUI_51: -2527370702238886274
+      difficultyUI_52: -8794778560463950085
+      difficultyUI_53: 6454614804161297593
+      difficultyUI_54: 4915244572827838364
+      difficultyUI_55: -8654467111368416443
+      difficultyUI_56: -2003899705457962900
+      difficultyUI_57: 1414135187094216885
+      difficultyUI_58: -8337403983393835130
+      difficultyUI_59: 779459031949157475
+      difficultyUI_6: -354192785373765852
+      difficultyUI_60: -7527823026776114497
+      difficultyUI_61: 2877987338303302947
+      difficultyUI_62: 36073446532749094
+      difficultyUI_63: 6878941516865193485
+      difficultyUI_64: 5626182464013619319
+      difficultyUI_65: -7635970319245470724
+      difficultyUI_66: -353022435091242864
+      difficultyUI_67: -6063647173510249084
+      difficultyUI_68: 5789168076543673971
+      difficultyUI_69: 6282854317257839142
+      difficultyUI_7: -5101201257792734992
+      difficultyUI_70: 5908599221614940273
+      difficultyUI_71: 957139840305919176
+      difficultyUI_72: -8136860498068630244
+      difficultyUI_73: 5894397742464078292
+      difficultyUI_74: -4829445821857874230
+      difficultyUI_75: 4655776106480360140
+      difficultyUI_76: 2907313683164881475
+      difficultyUI_77: 8812909660497514378
+      difficultyUI_78: -8559431381724347990
+      difficultyUI_79: 4979115093851991162
+      difficultyUI_8: 6445726345906062393
+      difficultyUI_80: 4433500652736565405
+      difficultyUI_81: -7890589152814960254
+      difficultyUI_82: 8612513128327305457
+      difficultyUI_83: -3017553895446121176
+      difficultyUI_84: -7787687776385591951
+      difficultyUI_85: -2575188369868855834
+      difficultyUI_86: -88512675379623900
+      difficultyUI_87: 8466153825617439558
+      difficultyUI_88: -258156489810079954
+      difficultyUI_89: 2609253425992508736
+      difficultyUI_9: -1692239864314395206
+      difficultyUI_90: 2192922036810511484
+      difficultyUI_91: 9086025555674629609
+      difficultyUI_92: -3076229723500619810
+      difficultyUI_93: 6233382037788647980
+      difficultyUI_94: 6572140888674137107
+      difficultyUI_95: -2251559003895758382
+      difficultyUI_96: 7634912429019628791
+      difficultyUI_97: 8711124553023977857
+      difficultyUI_98: -3008719379783667221
+      difficultyUI_99: 8757638524487192076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

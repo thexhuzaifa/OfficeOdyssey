@@ -1,0 +1,826 @@
+fileFormatVersion: 2
+guid: 2a19210cf8238e243bf51a32997a0a4f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1232677171999966322
+    second: Game Menu Button_0
+  - first:
+      213: -4416168627765158906
+    second: Game Menu Button_1
+  - first:
+      213: -6381608211245281534
+    second: Game Menu Button_2
+  - first:
+      213: 7463598711734213055
+    second: Game Menu Button_3
+  - first:
+      213: 7679754995163222882
+    second: Game Menu Button_4
+  - first:
+      213: -149692625279088299
+    second: Game Menu Button_5
+  - first:
+      213: 5254023973047132229
+    second: Game Menu Button_6
+  - first:
+      213: 4160238900233487125
+    second: Game Menu Button_7
+  - first:
+      213: 3399316382160688229
+    second: Game Menu Button_8
+  - first:
+      213: 9096884020974649097
+    second: Game Menu Button_9
+  - first:
+      213: 2465250556383995020
+    second: Game Menu Button_10
+  - first:
+      213: 5142232967196050337
+    second: Game Menu Button_11
+  - first:
+      213: -8577454291094056989
+    second: Game Menu Button_12
+  - first:
+      213: 3241762036880184357
+    second: Game Menu Button_13
+  - first:
+      213: -8822667058569503580
+    second: Game Menu Button_14
+  - first:
+      213: -1790409099834414457
+    second: Game Menu Button_15
+  - first:
+      213: -5534743623765463684
+    second: Game Menu Button_16
+  - first:
+      213: -3146550859046266418
+    second: Game Menu Button_17
+  - first:
+      213: -2765927709255736307
+    second: Game Menu Button_18
+  - first:
+      213: 601980906617708093
+    second: Game Menu Button_19
+  - first:
+      213: -5173799371939792648
+    second: Game Menu Button_20
+  - first:
+      213: 5209650843174135371
+    second: Game Menu Button_21
+  - first:
+      213: 5184502821860039792
+    second: Game Menu Button_22
+  - first:
+      213: -6102393179597965066
+    second: Game Menu Button_23
+  - first:
+      213: 5378777691187675627
+    second: Game Menu Button_24
+  - first:
+      213: -6505182267666032910
+    second: Game Menu Button_25
+  - first:
+      213: 4263480603952588575
+    second: Game Menu Button_26
+  - first:
+      213: -6954453837457598040
+    second: Game Menu Button_27
+  - first:
+      213: 2482653241291872048
+    second: Game Menu Button_28
+  - first:
+      213: -897010915583194606
+    second: Game Menu Button_29
+  - first:
+      213: -7839876929244322897
+    second: Game Menu Button_30
+  - first:
+      213: -8493682259010386095
+    second: Game Menu Button_31
+  - first:
+      213: 3246698082851562830
+    second: Game Menu Button_32
+  - first:
+      213: 7643026828537311357
+    second: Game Menu Button_33
+  - first:
+      213: 7056852690964080960
+    second: Game Menu Button_34
+  - first:
+      213: -3183532317829828446
+    second: Game Menu Button_35
+  - first:
+      213: -6120919058217157690
+    second: Game Menu Button_36
+  - first:
+      213: 5691022379540281179
+    second: Game Menu Button_37
+  - first:
+      213: -6601638688039086160
+    second: Game Menu Button_38
+  - first:
+      213: -246318934234498512
+    second: Game Menu Button_39
+  - first:
+      213: 9204838919106024012
+    second: Game Menu Button_40
+  - first:
+      213: 3618715684805540702
+    second: Game Menu Button_41
+  - first:
+      213: 7925897584614168409
+    second: Game Menu Button_42
+  - first:
+      213: -3031228969358173170
+    second: Game Menu Button_43
+  - first:
+      213: -525896145101044838
+    second: Game Menu Button_44
+  - first:
+      213: 8498720896296742810
+    second: Game Menu Button_45
+  - first:
+      213: 2302234787739835635
+    second: Game Menu Button_46
+  - first:
+      213: -1007354114463182977
+    second: Game Menu Button_47
+  - first:
+      213: 5690561125463253154
+    second: Game Menu Button_48
+  - first:
+      213: -4974275141569155082
+    second: Game Menu Button_49
+  - first:
+      213: -3267985941340321967
+    second: Game Menu Button_50
+  - first:
+      213: -619467146927978244
+    second: Game Menu Button_51
+  - first:
+      213: -1128148074205806863
+    second: Game Menu Button_52
+  - first:
+      213: 4907255792773371876
+    second: Game Menu Button_53
+  - first:
+      213: -499376973927743041
+    second: Game Menu Button_54
+  - first:
+      213: -7733233703702779830
+    second: Game Menu Button_55
+  - first:
+      213: -1183688544103285
+    second: Game Menu Button_56
+  - first:
+      213: -8086719716565682259
+    second: Game Menu Button_57
+  - first:
+      213: 1375318920324018857
+    second: Game Menu Button_58
+  - first:
+      213: -6062758470976368911
+    second: Game Menu Button_59
+  - first:
+      213: 186824862569646168
+    second: Game Menu Button_60
+  - first:
+      213: 6605633028468571862
+    second: Game Menu Button_61
+  - first:
+      213: -7388979008283312208
+    second: Game Menu Button_62
+  - first:
+      213: 6842579392949409197
+    second: Game Menu Button_63
+  - first:
+      213: -6101594468853570965
+    second: Game Menu Button_64
+  - first:
+      213: 404243191246765634
+    second: Game Menu Button_65
+  - first:
+      213: 2607362698212812410
+    second: Game Menu Button_66
+  - first:
+      213: -5892406475955993769
+    second: Game Menu Button_67
+  - first:
+      213: 4501459902040607863
+    second: Game Menu Button_68
+  - first:
+      213: -6231928091728924849
+    second: Game Menu Button_69
+  - first:
+      213: 6365737827702342451
+    second: Game Menu Button_70
+  - first:
+      213: -9168028691032724842
+    second: Game Menu Button_71
+  - first:
+      213: 6812262052876105621
+    second: Game Menu Button_72
+  - first:
+      213: -2980314062951630357
+    second: Game Menu Button_73
+  - first:
+      213: -7134415203339769904
+    second: Game Menu Button_74
+  - first:
+      213: -797882567201609559
+    second: Game Menu Button_75
+  - first:
+      213: 1669457407187986075
+    second: Game Menu Button_76
+  - first:
+      213: 8381633428729613264
+    second: Game Menu Button_77
+  - first:
+      213: 2720022863723546883
+    second: Game Menu Button_78
+  - first:
+      213: 3017694179119046610
+    second: Game Menu Button_79
+  - first:
+      213: -3135593475907480337
+    second: Game Menu Button_80
+  - first:
+      213: 1125015933825593517
+    second: Game Menu Button_81
+  - first:
+      213: -1291150405900102535
+    second: Game Menu Button_82
+  - first:
+      213: -636611397847615333
+    second: Game Menu Button_83
+  - first:
+      213: -7797327111779591359
+    second: Game Menu Button_84
+  - first:
+      213: 8482523220790641836
+    second: Game Menu Button_85
+  - first:
+      213: 7041942796665176077
+    second: Game Menu Button_86
+  - first:
+      213: -4506263818459768722
+    second: Game Menu Button_87
+  - first:
+      213: -6134704874527857981
+    second: Game Menu Button_88
+  - first:
+      213: 1748371210731570730
+    second: Game Menu Button_89
+  - first:
+      213: 8926558182976929732
+    second: Game Menu Button_90
+  - first:
+      213: -561332000221833227
+    second: Game Menu Button_91
+  - first:
+      213: -5412648560657266127
+    second: Game Menu Button_92
+  - first:
+      213: 6427733674214713262
+    second: Game Menu Button_93
+  - first:
+      213: -2793666344898316118
+    second: Game Menu Button_94
+  - first:
+      213: -5617512359545224248
+    second: Game Menu Button_95
+  - first:
+      213: 8181865150945249841
+    second: Game Menu Button_96
+  - first:
+      213: 4949858628935295990
+    second: Game Menu Button_97
+  - first:
+      213: 2168665583229256871
+    second: Game Menu Button_98
+  - first:
+      213: 4562226132508461307
+    second: Game Menu Button_99
+  - first:
+      213: -7328921526595677460
+    second: Game Menu Button_100
+  - first:
+      213: -5338649501710238476
+    second: Game Menu Button_101
+  - first:
+      213: 2873008451349373551
+    second: Game Menu Button_102
+  - first:
+      213: 3721348544829179787
+    second: Game Menu Button_103
+  - first:
+      213: -310117657932969412
+    second: Game Menu Button_104
+  - first:
+      213: 4616382766856602867
+    second: Game Menu Button_105
+  - first:
+      213: 1355666643854112061
+    second: Game Menu Button_106
+  - first:
+      213: -1158953884026577675
+    second: Game Menu Button_107
+  - first:
+      213: -6800451170245361953
+    second: Game Menu Button_108
+  - first:
+      213: -534394440925157860
+    second: Game Menu Button_109
+  - first:
+      213: -8309246732305833334
+    second: Game Menu Button_110
+  - first:
+      213: -8567448433135668615
+    second: Game Menu Button_111
+  - first:
+      213: 5000429127804403506
+    second: Game Menu Button_112
+  - first:
+      213: 4973020846314721900
+    second: Game Menu Button_113
+  - first:
+      213: 7256479882109193969
+    second: Game Menu Button_114
+  - first:
+      213: 2819331575805430583
+    second: Game Menu Button_115
+  - first:
+      213: 7344284630780242257
+    second: Game Menu Button_116
+  - first:
+      213: 8386274326578467727
+    second: Game Menu Button_117
+  - first:
+      213: 4282446645970989950
+    second: Game Menu Button_118
+  - first:
+      213: -1479999829353093051
+    second: Game Menu Button_119
+  - first:
+      213: -7469783721953224845
+    second: Game Menu Button_120
+  - first:
+      213: 4427287802148779180
+    second: Game Menu Button_121
+  - first:
+      213: 2516222828346462114
+    second: Game Menu Button_122
+  - first:
+      213: -5822143976568586910
+    second: Game Menu Button_123
+  - first:
+      213: -94544100247688880
+    second: Game Menu Button_124
+  - first:
+      213: 7434491479058702502
+    second: Game Menu Button_125
+  - first:
+      213: 9191113901760676123
+    second: Game Menu Button_126
+  - first:
+      213: 4936239985541914405
+    second: Game Menu Button_127
+  - first:
+      213: -4281033851005557641
+    second: Game Menu Button_128
+  - first:
+      213: -8621611907842537080
+    second: Game Menu Button_129
+  - first:
+      213: -743412889569346402
+    second: Game Menu Button_130
+  - first:
+      213: -4100130378902192022
+    second: Game Menu Button_131
+  - first:
+      213: 5005682132649665040
+    second: Game Menu Button_132
+  - first:
+      213: -2389648954382486920
+    second: Game Menu Button_133
+  - first:
+      213: -5799523567643514357
+    second: Game Menu Button_134
+  - first:
+      213: -239351440916302044
+    second: Game Menu Button_135
+  - first:
+      213: 8426982141732079324
+    second: Game Menu Button_136
+  - first:
+      213: 5383841044121278328
+    second: Game Menu Button_137
+  - first:
+      213: -7619274968601204030
+    second: Game Menu Button_138
+  - first:
+      213: -4935073791816353171
+    second: Game Menu Button_139
+  - first:
+      213: 5230440975304980787
+    second: Game Menu Button_140
+  - first:
+      213: -1923392128407099361
+    second: Game Menu Button_141
+  - first:
+      213: 9137332078451552232
+    second: Game Menu Button_142
+  - first:
+      213: -8020474458977828555
+    second: Game Menu Button_143
+  - first:
+      213: 1021381015450334495
+    second: Game Menu Button_144
+  - first:
+      213: 9171219063537152144
+    second: Game Menu Button_145
+  - first:
+      213: -6691367864708096730
+    second: Game Menu Button_146
+  - first:
+      213: -3164318476805041355
+    second: Game Menu Button_147
+  - first:
+      213: 1241294584288252326
+    second: Game Menu Button_148
+  - first:
+      213: -4767990676868303002
+    second: Game Menu Button_149
+  - first:
+      213: 5732673922410976478
+    second: Game Menu Button_150
+  - first:
+      213: 562662976989366486
+    second: Game Menu Button_151
+  - first:
+      213: 6185867173712261643
+    second: Game Menu Button_152
+  - first:
+      213: -8446572935924993291
+    second: Game Menu Button_153
+  - first:
+      213: -8055594403329221613
+    second: Game Menu Button_154
+  - first:
+      213: -8400891930276997322
+    second: Game Menu Button_155
+  - first:
+      213: -8274988416759168409
+    second: Game Menu Button_156
+  - first:
+      213: 7467147342740670225
+    second: Game Menu Button_157
+  - first:
+      213: -2563314864099272358
+    second: Game Menu Button_158
+  - first:
+      213: 1947889874703821279
+    second: Game Menu Button_159
+  - first:
+      213: 7217884587457628502
+    second: Game Menu Button_160
+  - first:
+      213: 2310463818240629224
+    second: Game Menu Button_161
+  - first:
+      213: 2785439706185171874
+    second: Game Menu Button_162
+  - first:
+      213: 6243928322873552315
+    second: Game Menu Button_163
+  - first:
+      213: 8314820023393873484
+    second: Game Menu Button_164
+  - first:
+      213: -4012631197600628749
+    second: Game Menu Button_165
+  - first:
+      213: -6970174681962359210
+    second: Game Menu Button_166
+  - first:
+      213: 1077369870137460415
+    second: Game Menu Button_167
+  - first:
+      213: 1937170784723150466
+    second: Game Menu Button_168
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Game Menu Button_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 236
+        width: 245
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2748acf5b595b1110800000000000000
+      internalID: 1232677171999966322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Menu Button_1
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 233
+        width: 234
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713cc678f0a28d847baab762b2e98476
+      internalID: -4416168627765158906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Menu Button_2
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 237
+        width: 242
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d999fa84ca7cc134ea8f06d5927edccc
+      internalID: -6381608211245281534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Menu Button_3
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 210
+        width: 632
+        height: 365
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c05e66cc9f882164fafae1cb626ae8eb
+      internalID: 7463598711734213055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Menu Button_4
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 239
+        width: 242
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ed8b907f242ceb40857024eb6a49599
+      internalID: 7679754995163222882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Menu Button_5
+      rect:
+        serializedVersion: 2
+        x: 1598
+        y: 240
+        width: 234
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea1f7a22cb1d98468c1df2dd51ee865
+      internalID: -149692625279088299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Menu Button_6
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 239
+        width: 231
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16ebd8bd13f27d4389d7d564ec766fc
+      internalID: 5254023973047132229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 434e9ad24d831db4eb5e1c2a473aa03d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":2078.0,"y":757.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Game Menu Button_0: 1232677171999966322
+      Game Menu Button_1: -4416168627765158906
+      Game Menu Button_2: -6381608211245281534
+      Game Menu Button_3: 7463598711734213055
+      Game Menu Button_4: 7679754995163222882
+      Game Menu Button_5: -149692625279088299
+      Game Menu Button_6: 5254023973047132229
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
