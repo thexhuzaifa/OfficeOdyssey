@@ -352,6 +352,8 @@ public class gameManager : MonoBehaviour
     public void Complete()
     {
         completeUI.SetActive(true);
+        // Level finished: a natural break for an interstitial (cooldown in AdsConfig).
+        AdsManager.OnLevelComplete();
         objectiveTxt.text = objective_tick.Length + "/" + objective_tick.Length;
         timeTxt.text = (int)totalTime + " sec";
         scoreTxt.text = "" + collectiblePoints * 5;
@@ -393,11 +395,20 @@ public class gameManager : MonoBehaviour
         count++;
         Time.timeScale = 0f;
 
-        if (count >= 3)
+        // Out of respawns: offer one more life for a rewarded ad (opt-in button,
+        // only shown while a rewarded ad is ready).
+        if (respawnCount > 5)
         {
-            count = 0;
-            GameObject.Find("Ads").GetComponent<Ads>().ShowInterstitialAd();
+            RewardedContinueButton.Offer(gameOverUI, "Restart", () =>
+            {
+                respawnCount = 5; // Restart() then respawns at the last checkpoint
+                Restart();
+            });
         }
+
+        // Interstitial on the respawn / game over screen. Works in every level now
+        // (before, only level 1 had the "Ads" object, so levels 2-7 never showed ads).
+        AdsManager.OnGameOver();
     }
 
     public void restartMiniGame()
