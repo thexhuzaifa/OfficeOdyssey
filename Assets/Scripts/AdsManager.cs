@@ -142,8 +142,14 @@ public class AdsManager : MonoBehaviour
     {
         // Every ad callback (loaded, closed, reward) comes back on Unity's main
         // thread, so game code and Unity APIs can be used safely inside them.
+        Debug.Log(Tag + "AdsManager started" + (UseTestAds ? " (TEST ads)" : ""));
         MobileAds.RaiseAdEventsOnUnityMainThread = true;
-        RequestConsentThenStart();
+        try { RequestConsentThenStart(); }
+        catch (Exception e)
+        {
+            Debug.LogError(Tag + "Consent step crashed, starting ads anyway: " + e.Message);
+            StartSdk();
+        }
     }
 
     // ---------------------------------------------------------------- consent
@@ -153,6 +159,10 @@ public class AdsManager : MonoBehaviour
         // If consent was already given in an earlier session, ads can start
         // right away while the consent info refreshes in the background.
         if (SafeCanRequestAds()) StartSdk();
+
+        // Safety net: if the consent step never answers (seen on some devices),
+        // start the ad SDK anyway after a few seconds instead of showing no ads.
+        StartCoroutine(ConsentTimeout());
 
         Debug.Log(Tag + "Requesting consent info");
         var request = new ConsentRequestParameters();
@@ -170,6 +180,7 @@ public class AdsManager : MonoBehaviour
             Debug.Log(Tag + "Consent info updated, status " + ConsentInformation.ConsentStatus);
             ConsentForm.LoadAndShowConsentFormIfRequired((FormError formError) => RunOnMainThread(() =>
             {
+                Debug.Log(Tag + "Consent form step finished");
                 if (formError != null)
                     Debug.LogWarning(Tag + "Consent form error: " + formError.Message);
 
@@ -177,6 +188,18 @@ public class AdsManager : MonoBehaviour
                 else Debug.Log(Tag + "User has not allowed ads yet; ads stay off.");
             }));
         }));
+    }
+
+    const float ConsentTimeoutSeconds = 6f;
+
+    System.Collections.IEnumerator ConsentTimeout()
+    {
+        yield return new WaitForSecondsRealtime(ConsentTimeoutSeconds);
+        if (!sdkStarted)
+        {
+            Debug.LogWarning(Tag + "Consent step did not finish in " + ConsentTimeoutSeconds + " s, starting ads anyway");
+            StartSdk();
+        }
     }
 
     static bool SafeCanRequestAds()
@@ -222,7 +245,7 @@ public class AdsManager : MonoBehaviour
         Debug.Log(Tag + "Initializing Google Mobile Ads" + (UseTestAds ? " (TEST ads)" : ""));
         MobileAds.Initialize(status => RunOnMainThread(() =>
         {
-            Debug.Log(Tag + "Google Mobile Ads initialized");
+            Debug.Log(Tag + "Google Mobile Ads initialized, loading ads");
             LoadInterstitial();
             LoadRewarded();
             UpdateBannerForScene(SceneManager.GetActiveScene());
@@ -266,7 +289,12 @@ public class AdsManager : MonoBehaviour
 
     void LoadInterstitial()
     {
-        if (!sdkStarted || interstitialLoading) return;
+        if (!sdkStarted)
+        {
+            Debug.Log(Tag + "Ad SDK not started yet, interstitial will load after it starts");
+            return;
+        }
+        if (interstitialLoading) return;
         if (interstitial != null && interstitial.CanShowAd()) return;
 
         interstitialLoading = true;
