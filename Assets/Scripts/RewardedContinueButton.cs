@@ -12,7 +12,7 @@ using UnityEngine.UI;
 public static class RewardedContinueButton
 {
     const string Label = "Continue (Watch Ad)";
-    static readonly Dictionary<int, Button> created = new Dictionary<int, Button>();
+    static readonly Dictionary<GameObject, Button> created = new Dictionary<GameObject, Button>();
 
     public static void Offer(GameObject panel, string templateMethod, Action onReward)
     {
@@ -39,7 +39,8 @@ public static class RewardedContinueButton
 
     static Button GetOrCreate(GameObject panel, string templateMethod)
     {
-        int key = panel.GetInstanceID();
+        // Keyed by the panel itself (GetInstanceID is an error in newer Unity versions).
+        GameObject key = panel;
         if (created.TryGetValue(key, out Button existing) && existing != null) return existing;
 
         Button template = FindTemplate(panel, templateMethod);
