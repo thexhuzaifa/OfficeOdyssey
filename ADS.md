@@ -12,8 +12,11 @@ All ad code is in `Assets/Scripts/AdsManager.cs`; IDs and limits in `Assets/Scri
 
 ## Still to do in AdMob
 1. Done: app ID fixed to ~7008321466 (it was ~7527973865), Rewarded and Banner
-   unit IDs are in `AdsConfig.cs` (Dec 31 2026). Confirm the interstitial unit
-   /7511661993 belongs to the ~7008321466 app.
+   unit IDs are in `AdsConfig.cs` (Dec 31 2026). Jan 1 2027: interstitial
+   switched to /7788059828 ("int1", the one under ~7008321466); the old
+   /7511661993 is not under this app.
+   Check AdMob > Apps > this app > App settings: an app-level frequency cap
+   (for example 1 impression per user per day) stops every ad after the first.
 2. Privacy & messaging: create a **GDPR message** (and US states message) for
    this app so the consent form can show.
 3. Put `app-ads.txt` (in this repo) at the root of the developer website that

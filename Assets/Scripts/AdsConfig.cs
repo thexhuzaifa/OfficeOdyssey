@@ -9,9 +9,9 @@ public static class AdsConfig
     // "Maude Natasha: Office Odyssey". Before Dec 31 2026 this project used
     // ~7527973865 while the Natasha project used ~7008321466 (mixed up).
 
-    // Interstitial unit that was already in the code. TODO: confirm in AdMob that it
-    // belongs to the ~7008321466 app; if not, create one there and paste it here.
-    public const string AndroidInterstitialId = "ca-app-pub-6028427207205871/7511661993";
+    // Interstitial unit "int1" under app ~7008321466 (checked in AdMob Jan 1 2027).
+    // The old /7511661993 is not under this app, so it was replaced.
+    public const string AndroidInterstitialId = "ca-app-pub-6028427207205871/7788059828";
 
     // Rewarded unit (created Dec 31 2026 under app ~7008321466).
     public const string AndroidRewardedId = "ca-app-pub-6028427207205871/1706627317";
